@@ -293,6 +293,9 @@
     nav{left:12px;right:12px;transform:none;min-width:0;width:auto;top:12px;flex-wrap:wrap;padding:10px 14px;border-radius:14px}
     .menu-btn{display:inline-flex}
     nav a.link,nav .btn-sm{display:none}
+    nav .logo{margin-right:auto}
+    nav .theme-btn{order:2;margin-left:0}
+    nav .menu-btn{order:3}
     nav.open a.link,nav.open .btn-sm{display:block;width:100%;text-align:center;margin:0;order:9}
     nav.open .btn-sm{order:10}
   }
@@ -323,6 +326,7 @@
 
 <nav>
   <div class="logo">Shaheeka<span>.</span>Farvin</div>
+  <a class="link" href="#" id="homeLink">Home</a>
   <a class="link" href="#about">About</a>
   <a class="link" href="#skills">Skills</a>
   <a class="link" href="#work">Work</a>
@@ -794,7 +798,9 @@
   const nav=document.querySelector('nav'), mb=document.getElementById('menuBtn');
   if(!nav||!mb) return;
   mb.addEventListener('click',()=>{const o=nav.classList.toggle('open'); mb.setAttribute('aria-expanded',o);});
-  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open'); mb.setAttribute('aria-expanded','false');}));
+  const closeMenu=()=>{nav.classList.remove('open'); mb.setAttribute('aria-expanded','false');};
+  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));
+  addEventListener('scroll',()=>{ if(nav.classList.contains('open')) closeMenu(); },{passive:true});
 })();
 </script>
 </body>
