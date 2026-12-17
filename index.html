@@ -150,7 +150,7 @@
   .proj{position:relative;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;transform-style:preserve-3d;transition:transform .15s ease-out,opacity .5s,box-shadow .4s,border-color .4s}
   .proj:hover{box-shadow:0 30px 56px -22px rgba(90,50,20,.38);border-color:rgba(138,81,48,.55)}
   .proj.hide{display:none}
-  .thumb{position:relative;height:96px;overflow:hidden;background:linear-gradient(135deg,var(--t1,#e6d3bd),var(--t2,#fffdf8));border-bottom:1px solid var(--glass-b)}
+  .thumb{position:relative;height:168px;overflow:hidden;background:linear-gradient(135deg,var(--t1,#e6d3bd),var(--t2,#fffdf8));border-bottom:1px solid var(--glass-b)}
   .thumb::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 25% 20%,rgba(255,255,255,.85),transparent 55%);transition:transform .8s}
   .proj:hover .thumb::before{transform:scale(1.1)}
   .thumb img.cover{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
@@ -163,6 +163,8 @@
   .proj .chip{font-size:.72rem;padding:4px 9px}
   .links{display:flex;gap:8px;margin-top:8px;padding-top:10px;border-top:1px solid var(--glass-b);flex-wrap:wrap}
   .links a{font-size:.75rem;font-weight:600;padding:6px 12px;border-radius:12px;border:1px solid var(--glass-b);color:var(--gold-d);background:var(--chip-bg);transition:.3s}
+  .more-btn{margin-top:8px;align-self:flex-start;font:inherit;font-size:.78rem;font-weight:700;letter-spacing:.04em;padding:8px 16px;border-radius:12px;border:0;background:var(--grad-btn);color:#fff;cursor:pointer;transition:transform .2s}
+  .more-btn:hover{transform:translateY(-1px)}
   .links a:hover{background:var(--grad-btn);color:#fff;border-color:transparent}
   .links .muted{font-size:.8rem;color:var(--muted);padding:7px 0}
 
@@ -434,8 +436,6 @@
     <button class="filter active" data-f="all">All</button>
     <button class="filter" data-f="full">Full Stack</button>
     <button class="filter" data-f="frontend">Frontend &amp; UI/UX</button>
-    <button class="filter" data-f="tools">Tools &amp; Academic</button>
-    <button class="filter" data-f="design">UI/UX Design</button>
   </div>
 
   <div class="projects" id="projects">
@@ -448,6 +448,7 @@
         <p>E-commerce website built for a store client, with a multi-category catalogue, search, filters, favourites, quick view and bag. WhatsApp-based checkout and an admin panel with image upload.</p>
         <div class="chips"><span class="chip">React</span><span class="chip">Express</span><span class="chip">MongoDB</span><span class="chip">JWT</span></div>
         <div class="links"><a href="https://serendip-app-production.up.railway.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/Serendip" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
@@ -459,6 +460,7 @@
         <p>Digital portal for the Faculty of Technology, Rajarata University. OTP sign-up, role-based access, online elections, complaints, lost &amp; found and announcements, plus <b>FOT Buddy</b>, an AI agent powered by Google Gemini that answers student questions.</p>
         <div class="chips"><span class="chip">MERN</span><span class="chip">Role-based Access</span><span class="chip">Elections</span><span class="chip">FOT Buddy AI Agent</span><span class="chip">Google Gemini</span></div>
         <div class="links"><a href="https://fot-hub-dev-git-vercel-deploy-shaheeka.vercel.app/login" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/FOT_HUB_DEV" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
@@ -470,6 +472,7 @@
         <p>Fitness web app with workouts, meal logging, progress tracking, profile settings and a community feed, built with React and an Express API.</p>
         <div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Node.js</span><span class="chip">Express</span></div>
         <div class="links"><a href="https://vyra-fitness-shaheeka.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/VYRA_Fintness_App" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
     <article class="glass proj reveal d2" data-cat="full" style="--t1:#e6d3bd;--t2:#fffdf8">
@@ -480,6 +483,7 @@
         <p>Personal finance tracker in LKR with transactions, monthly budgets, savings goals with photo uploads, and analytics across custom time ranges.</p>
         <div class="chips"><span class="chip">React 19</span><span class="chip">Express 5</span><span class="chip">MySQL</span><span class="chip">JWT</span></div>
         <div class="links"><a href="https://github.com/ShaheekaFarvin/finance-tracker" target="_blank" rel="noopener">GitHub</a><a href="https://www.figma.com/design/s9fq6ZwdJ4mjeYVSrtnzJs/Finora-%E2%80%94-UI-Recreation?node-id=0-1" target="_blank" rel="noopener">Figma</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
@@ -491,6 +495,7 @@
         <p>Premium poster e-commerce website with cart, wishlist, checkout, a Buy 2 Get 1 Free offer, user accounts, order history and an admin dashboard.</p>
         <div class="chips"><span class="chip">Node.js</span><span class="chip">Express</span><span class="chip">Admin Dashboard</span><span class="chip">Responsive</span></div>
         <div class="links"><a href="https://anime-poster-elevator.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/Anime_poster_Elevator-" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
@@ -504,6 +509,7 @@
         <p>Futuristic 3D web design agency website with Three.js scenes, GSAP-driven motion and a Tailwind-styled responsive layout.</p>
         <div class="chips"><span class="chip">React</span><span class="chip">Three.js</span><span class="chip">GSAP</span><span class="chip">Tailwind</span></div>
         <div class="links"><a href="https://nova-design-delta.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/NovaDesign_3D" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
@@ -515,6 +521,7 @@
         <p>Redesigned the official website of a technology solutions company offering custom software, cloud and AI services, with a refined dark-and-accent visual system.</p>
         <div class="chips"><span class="chip">React</span><span class="chip">Redesign</span><span class="chip">Responsive</span></div>
         <div class="links"><a href="https://opusbyte-official-website.netlify.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/OpusByte-official-Website" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
@@ -526,6 +533,7 @@
         <p>Premium car marketplace with a cinematic hero, responsive inventory, car detail pages, favourites, a garage, messaging, login and an admin dashboard.</p>
         <div class="chips"><span class="chip">Figma</span><span class="chip">HTML/CSS/JS</span><span class="chip">Responsive</span></div>
         <div class="links"><a href="https://classic-house-car.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/ClassicHouse_Car" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
@@ -537,6 +545,7 @@
         <p>Food ordering web application with menu browsing and cart interactions, built with a clean, responsive interface.</p>
         <div class="chips"><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span></div>
         <div class="links"><a href="https://crave-food-ordering-shaheeka.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/CRAVE-FOOD-Ordering" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
@@ -548,6 +557,7 @@
         <p>An AI agent built into the FOT Hub campus portal and powered by the Google Gemini API. It answers student questions about the Faculty of Technology, and the endpoint requires a JWT login so only authenticated users can access it.</p>
         <div class="chips"><span class="chip">Google Gemini API</span><span class="chip">JWT Protected</span><span class="chip">Student Q&amp;A</span></div>
         <div class="links"><a href="https://fot-hub-dev-git-vercel-deploy-shaheeka.vercel.app/login" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/ShaheekaFarvin/FOT_HUB_DEV" target="_blank" rel="noopener">GitHub</a></div>
+        <button class="more-btn" type="button">More details</button>
       </div>
     </article>
 
