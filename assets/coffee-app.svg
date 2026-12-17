@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f5ebe4"/>
+      <stop offset="1" stop-color="#e6cfc6"/>
+    </linearGradient>
+    <linearGradient id="cup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8e1b2c"/>
+      <stop offset="1" stop-color="#5c1420"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <!-- steam -->
+  <g fill="none" stroke="#8e1b2c" stroke-width="10" stroke-linecap="round" opacity="0.5">
+    <path d="M700 300 C670 250 730 220 700 170"/>
+    <path d="M800 300 C770 250 830 220 800 170"/>
+    <path d="M900 300 C870 250 930 220 900 170"/>
+  </g>
+  <!-- saucer -->
+  <ellipse cx="800" cy="640" rx="260" ry="36" fill="#5c1420" opacity="0.25"/>
+  <!-- cup -->
+  <path d="M580 330 H1020 V520 C1020 600 960 640 880 640 H720 C640 640 580 600 580 520 Z" fill="url(#cup)"/>
+  <!-- handle -->
+  <path d="M1020 390 H1080 C1130 390 1130 500 1080 500 H1020" fill="none" stroke="#5c1420" stroke-width="26" stroke-linecap="round"/>
+  <!-- coffee surface -->
+  <ellipse cx="800" cy="330" rx="220" ry="34" fill="#3a2320"/>
+  <!-- label -->
+  <text x="800" y="800" text-anchor="middle" font-family="Georgia, serif" font-size="72" font-weight="700" fill="#5c1420">Coffee App</text>
+  <text x="800" y="850" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#5c1420" opacity="0.75">Mobile UI · Figma prototype</text>
+</svg>
