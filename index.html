@@ -144,6 +144,7 @@
 
   .filters{display:flex;flex-wrap:wrap;gap:10px;margin:44px 0 34px}
   .filter{padding:10px 20px;border-radius:12px;border:1px solid var(--glass-b);background:var(--chip-bg);color:var(--ink2);font:inherit;font-size:.88rem;font-weight:500;cursor:pointer;transition:.3s}
+  @media (max-width:700px){.filters{flex-wrap:nowrap;gap:6px;margin:30px 0 26px}.filter{flex:1 1 0;min-width:0;padding:10px 6px;font-size:.74rem;line-height:1.25;text-align:center}}
   .filter:hover{color:var(--gold-d);border-color:var(--gold)}
   .filter.active{background:var(--grad-btn);color:#fff;border-color:transparent;box-shadow:0 10px 22px -10px rgba(138,81,48,.8)}
   .projects{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px;perspective:1200px}
